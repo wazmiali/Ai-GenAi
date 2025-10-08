@@ -1,7 +1,3 @@
-Here is a concise README proposal (just key parts) for **Ai-GenAi**.
-
----
-
 # Ai-GenAi
 
 ## About
