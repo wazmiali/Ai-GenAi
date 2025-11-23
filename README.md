@@ -22,7 +22,7 @@ cd Ai-GenAi
 
 * Open the Jupyter notebooks
 * Run cells step by step
-* Modify or extend models
+* Modify or extend models.
 
 ## Contributing
 
